@@ -11,5 +11,7 @@ This is a command-line quiz game that asks the user 3 general knowledge question
 - Conditional Statements (`if / elif / else`)
 - Input Sanitization (`.strip()` and `.lower()`)
 - Basic Control Flow
-
+**
+#Sample output** 
+<img width="862" height="523" alt="Screenshot 2026-08-19 145356" src="https://github.com/user-attachments/assets/8b2d5e40-67bb-4b9f-9ba6-3292dde973f3" />
 
