@@ -12,3 +12,4 @@ This is a command-line quiz game that asks the user 3 general knowledge question
 - Input Sanitization (`.strip()` and `.lower()`)
 - Basic Control Flow
 
+
